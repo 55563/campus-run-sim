@@ -110,7 +110,7 @@ $env:PMD3_PYTHON = "C:\Python312\python.exe"
 
 ## Android 版
 
-APK 在 `android/FakeRun-NTUQidong-v9-debug.apk`。
+直接下载：[**FakeRun-NTUQidong-v9-debug.apk**](https://github.com/55563/campus-run-sim/releases/download/v9/FakeRun-NTUQidong-v9-debug.apk)（6.3 MB）
 
 ### 安装
 
