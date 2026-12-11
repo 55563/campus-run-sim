@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.gpx
+*.log
+_play.log
+.pytest_cache/
+node_modules/
+.DS_Store
+Thumbs.db
+*.tmp
